@@ -1,0 +1,137 @@
+ 
+  .subscribe-btn {
+    background-color: rgb(204, 0, 0);
+    color: white;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 2px;
+    margin-left: 20px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: opacity 0.15s;
+    vertical-align: top;
+  }
+
+  .subscribe-btn:hover{
+    opacity: 0.7;
+  }
+
+  .subscribe-btn:active{
+    opacity: 0.5;
+  }
+
+  .join-btn:hover{
+    background-color: blue;
+    color: white;
+  }
+
+  .join-btn:active{
+   opacity: 0.6;
+  }
+
+   .join-btn{
+    background-color: white;
+    color: rgb(6, 95, 212);
+    border-color: rgb(6, 95, 212);
+    border: none;
+    border-style: solid;
+    border-width: 1PX;
+    padding-left: 30px;
+    padding-top: 20px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.15s, 
+     color 0.15s;
+     padding-top: 9px;
+     padding-bottom: 9px;
+     padding-right: 16px;
+     padding-left: 16px;
+     vertical-align: top;
+  }
+
+  .tweet-btn:hover{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+  }
+
+.tweet-btn{
+  background-color: rgba(1, 149, 255, 0.901);
+  color: white;
+  border-color: rgba(1, 149, 255, 0.901);
+  border-radius: 18px;
+  padding-top: 9px;
+  padding-right: 16px;
+  padding-bottom: 9px;
+  padding-left: 16px;
+  border-style: solid;
+  border-width: 0px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: box-shadow 0.15s;
+  vertical-align: top;
+}
+
+.uber-btn{
+  background-color: black;
+  color: white;
+  border-color: black;
+  border: none;
+  border-width: 0px;
+  height: 40px;
+  width: 110px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.linkedIn-btn{
+  background-color: rgb(6, 95, 212);
+  color: white;
+  border-color: rgb(6, 95, 212);
+  border: none;
+  border-radius: 100px;
+  height: 45px;
+  width: 200px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 6px;
+  margin-left: 8px;
+}
+
+.Amazon-btn{
+  background-color: rgb(247, 247, 89);
+  color: black;
+  border-color: rgb(247, 247, 89);
+  border: none;
+  height: 40px;
+  width: 190px;
+  cursor: pointer;
+  font-size: 15px;
+  border-radius: 20px;
+  margin-left: 8px;
+}
+
+.Stretch-btn{
+  background-color: green;
+  color: white;
+  border: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 16px;
+  padding-right: 16px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.Stretch-btn:hover{
+  opacity: 0.7;
+  border-width: 2px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  padding-left: 23px;
+  padding-right: 23px;
+}
